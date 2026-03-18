@@ -61,7 +61,6 @@ In an era where digital security breaches make headlines daily, **KeyForge** sta
 *Clean, professional authentication with forgot password support*
 <img width="694" height="534" alt="Login" src="https://github.com/user-attachments/assets/68c776aa-b1bc-46a4-95dd-7388f27f7be2" />
 <img width="694" height="534" alt="Signup" src="https://github.com/user-attachments/assets/ee7a5c95-ec02-4b4d-8656-c0c0f06f3ddc" />
-<img width="694" height="534" alt="reset" src="https://github.com/user-attachments/assets/a58355da-a63b-405c-b1d2-8e513b0a530e" />
 
 ### 🏠 Main Dashboard  
 *Intuitive password management with modern dark theme*
@@ -69,7 +68,6 @@ In an era where digital security breaches make headlines daily, **KeyForge** sta
 
 ### 🎲 Password Generator
 *Advanced customization with sliders for character types*
-<img width="694" height="534" alt="pass1" src="https://github.com/user-attachments/assets/8cb9e807-936d-47c6-8598-9126b8d64e49" />
 <img width="694" height="534" alt="pass2" src="https://github.com/user-attachments/assets/c410f4bb-b933-4c86-926c-820568b175e3" />
 
 ### 📱 Password Vault
@@ -264,7 +262,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Gaurav Singh**
 - 📧 Email: [Gauravsingh.code@gmail.com](mailto:Gauravsingh.code@gmail.com)
-- 💼 LinkedIn: [linkedin.com/in/gaurav-singh-7bb6b42b8](https://www.linkedin.com/in/gaurav-singh-7bb6b42b8)
+- 💼 LinkedIn: [linkedin.com/in/gaurav-singh-7bb6b42b8](https://www.linkedin.com/in/gauravsinghcode)
 - 🌐 GitHub: [@gauravsinghcode](https://github.com/gauravsinghcode)
 
 ---
